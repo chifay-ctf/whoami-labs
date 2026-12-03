@@ -1,0 +1,14 @@
+CISCO BDLITE - Flags obtenidas durante la auditoria
+Objetivo: 172.17.0.2
+Fecha: 2026-12-02
+
+[1] Panel de acceso (dashboard.php)
+CISCO_BDLITE{REDACTADO}
+
+[2] Activo restringido (assets, fila FLAG-06)
+CISCO_BDLITE{REDACTADO}
+
+[3] Secreto final (vault_secrets.FINAL_FLAG)
+CISCO_BDLITE{REDACTADO}
+
+Validacion: la flag [3] coincide con el valor esperado por startlab.sh.

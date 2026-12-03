@@ -1,0 +1,9 @@
+BDLITE - Evidencia de errores SQL expuestos (assets.php)
+Fecha: 2026-12-02 22:40:49 UTC
+
+$ curl -s -b cookies.txt -G --data-urlencode "search='" http://172.17.0.2/assets.php
+SQL Syntax Error: unrecognized token: "'"
+
+$ curl -s -b cookies.txt -G --data-urlencode "search=')" http://172.17.0.2/assets.php
+SQL Syntax Error: near ")": syntax error
+

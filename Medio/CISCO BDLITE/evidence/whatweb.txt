@@ -1,0 +1,1 @@
+http://172.17.0.2 [200 OK] Apache, Country[RESERVED][ZZ], HTML5, HTTPServer[Apache], IP[172.17.0.2], PHP[8.2.36], Title[BDLITE | Edge Telemetry & Asset Vault], X-Powered-By[PHP/8.2.36]

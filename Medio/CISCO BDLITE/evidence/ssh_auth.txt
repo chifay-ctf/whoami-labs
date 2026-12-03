@@ -1,0 +1,13 @@
+Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-02 16:29 -0600
+Nmap scan report for 172.17.0.2
+Host is up (0.000041s latency).
+
+PORT   STATE SERVICE
+22/tcp open  ssh
+| ssh-auth-methods: 
+|   Supported authentication methods: 
+|     publickey
+|_    password
+MAC Address: D6:AF:DD:08:94:60 (Unknown)
+
+Nmap done: 1 IP address (1 host up) scanned in 0.64 seconds

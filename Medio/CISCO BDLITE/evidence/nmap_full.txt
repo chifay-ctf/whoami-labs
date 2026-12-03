@@ -1,0 +1,14 @@
+# Nmap 7.991 scan initiated Wed Dec  2 16:23:42 2026 as: /usr/lib/nmap/nmap --privileged -sV -sC -p- --min-rate 3000 -oN /tmp/opencode/nmap_full.txt 172.17.0.2
+Nmap scan report for 172.17.0.2
+Host is up (0.0000010s latency).
+Not shown: 65533 closed tcp ports (reset)
+PORT   STATE SERVICE VERSION
+22/tcp open  ssh     OpenSSH 10.0p2 Debian 7+deb13u4 (protocol 2.0)
+80/tcp open  http    Apache httpd (PHP 8.2.36)
+|_http-title: BDLITE | Edge Telemetry & Asset Vault
+|_http-server-header: Apache
+MAC Address: D6:AF:DD:08:94:60 (Unknown)
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Wed Dec  2 16:23:50 2026 -- 1 IP address (1 host up) scanned in 7.41 seconds

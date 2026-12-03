@@ -1,0 +1,25 @@
+- Nikto v2.6.1
+---------------------------------------------------------------------------
++ Target IP:          172.17.0.2
++ Target Hostname:    172.17.0.2
++ Target Port:        80
++ Platform:           Unknown
++ Start Time:         2026-12-02 16:27:15 (GMT-6)
+---------------------------------------------------------------------------
++ Server: Apache
++ [000287] /: Retrieved x-powered-by header: PHP/8.2.36.
++ No CGI Directories found (use '-C all' to force check all possible dirs). CGI tests skipped.
++ [000029] /login.php: Cookie PHPSESSID created without the httponly flag. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies
++ [999967] /: Web Server returns a valid response with junk HTTP methods which may cause false positives.
++ [013587] /: Suggested security header missing: permissions-policy. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Permissions-Policy
++ [013587] /: Suggested security header missing: strict-transport-security. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Strict-Transport-Security
++ [013587] /: Suggested security header missing: content-security-policy. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP
++ [013587] /: Suggested security header missing: x-content-type-options. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Content-Type-Options
++ [013587] /: Suggested security header missing: referrer-policy. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Referrer-Policy
++ [006333] /login.php: Admin login page/section found.
++ [007342] /: X-Frame-Options header is deprecated and was replaced with the Content-Security-Policy HTTP header with the frame-ancestors directive. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/X-Frame-Options
++ [007352] /: The X-Content-Type-Options header is not set. This could allow the user agent to render the content of the site in a different fashion to the MIME type. See: https://www.netsparker.com/web-vulnerability-scanner/vulnerabilities/missing-content-type-header/
++ 8168 requests: 0 errors and 11 items reported on the remote host
++ End Time:           2026-12-02 16:27:19 (GMT-6) (4 seconds)
+---------------------------------------------------------------------------
++ 1 host(s) tested
