@@ -114,7 +114,6 @@ Enumeración de tablas y extracción de flags mediante `UNION SELECT`.
 
 ## Nota
 
-La URL oficial del laboratorio devolvió HTTP 404 durante la auditoría. El
-análisis se realizó sobre el despliegue local (`startlab.sh` + imagen Docker).
+El análisis se realizó sobre el despliegue local (`startlab.sh` + imagen Docker).
 Todas las pruebas se ejecutaron en un entorno autorizado y con fines
 formativos.
