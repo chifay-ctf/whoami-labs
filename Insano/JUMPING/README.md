@@ -1,8 +1,6 @@
 # Auditoría de Seguridad Ofensiva
 ## Laboratorio JUMPING — Pivoting DMZ → Red Interna
 
-![Portada](shots/01_recon_nmap.png)
-
 | Campo | Valor |
 |---|---|
 | **Laboratorio** | Whoami-Labs — JUMPING |
